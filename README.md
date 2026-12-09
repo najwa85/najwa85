@@ -1,16 +1,17 @@
-## Hi there 👋
+# Najwa
 
-<!--
-**najwa85/najwa85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior DevOps Engineer**
 
-Here are some ideas to get you started:
+I'm building my skills in Linux, Docker, networking, and cloud-native technologies through hands-on learning and practical experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+- **Operating Systems:** Linux, Ubuntu
+- **Containers:** Docker, Docker Compose
+- **Orchestration:** Kubernetes, K3s, Helm
+- **Networking:** TCP/IP, DNS, HTTP/HTTPS
+- **Tools:** Git, GitHub, Bash
+
+### Currently Learning
+
+Linux Administration · Docker · Kubernetes · DevOps Practices
