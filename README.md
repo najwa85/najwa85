@@ -1,4 +1,4 @@
-# Najwa
+# Najwa Baraka
 
 **Junior DevOps Engineer**
 
