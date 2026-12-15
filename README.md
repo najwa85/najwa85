@@ -1,95 +1,80 @@
  
 <div align="center">
 
-# Najwa
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=8B5CF6&text=Najwa&fontSize=75&height=130&fontAlignY=55" width="100%" alt="Najwa" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Junior+DevOps+Engineer;Linux+%7C+Docker+%7C+Kubernetes;Infrastructure+%26+Automation;Learning+by+Building" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=header" width="100%" />
-
-</div>
-
-## About
-
-Junior DevOps Engineer in progress, passionate about infrastructure, automation, and cloud-native technologies.
-
-Currently focused on building practical experience through hands-on projects and real-world labs.
-
-- Linux system administration
-- Docker and containerization
-- Kubernetes and orchestration
-- Monitoring and observability
-- CI/CD and automation
-
-## Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,bash,python,docker,kubernetes,git,github,prometheus,grafana,vscode" />
-
-</div>
-
-## Featured Projects
-
-### DesignOps Control Center
-
-Kubernetes monitoring and observability platform built with Minikube.
-
-**Stack:** Kubernetes · Prometheus · Grafana · Alertmanager
-
-[View Repository](https://github.com/najwa85/designops-control-center)
-
-### Mini Notes App
-
-A containerized REST API built with FastAPI and Docker.
-
-**Stack:** Python · FastAPI · Docker · PostgreSQL
-
-[View Repository](https://github.com/najwa85/mini-notes-app)
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=najwa85&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=najwa85&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Junior+DevOps+Engineer;Linux+%E2%80%A2+Docker+%E2%80%A2+Kubernetes;Infrastructure+%26+Automation;Monitoring+%26+Observability" alt="Typing SVG" />
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=najwa85&theme=tokyonight&hide_border=true" />
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/najwa85)
+[![Email](https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:najwabaraka7@gmail.com)
 
 </div>
 
-## Contribution Activity
+---
+
+### About Me
+
+Junior DevOps Engineer focused on Linux, containerization, Kubernetes, and infrastructure monitoring. Building practical projects through hands-on implementation.
+
+```yaml
+role: Junior DevOps Engineer
+focus:
+  - Linux Administration
+  - Docker & Kubernetes
+  - Monitoring & Observability
+  - Infrastructure Automation
+```
+
+---
+
+### Projects
+
+| Project | Description |
+|:--|:--|
+| [DesignOps Control Center](https://github.com/najwa85/designops-control-center) | Kubernetes Monitoring & Observability |
+| [Mini Notes App](https://github.com/najwa85/mini-notes-app) | FastAPI Application with Docker |
+
+---
+
+### Tech Stack
+
+**Infrastructure & Containers**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Minikube](https://img.shields.io/badge/Minikube-2C3E50?style=flat-square&logo=kubernetes&logoColor=white)
+
+**Monitoring**
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Development & Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+### GitHub Stats
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=najwa85&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://streak-stats.demolab.com/?user=najwa85&theme=tokyonight&hide_border=true" height="165" />
 
 </div>
 
-## Current Focus
-
-- Deepening Linux and networking fundamentals
-- Building Kubernetes projects
-- Implementing monitoring solutions
-- Exploring CI/CD pipelines and automation
-
-## Connect
+---
 
 <div align="center">
 
-<a href="https://github.com/najwa85">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<sub>Building, automating, and improving infrastructure.</sub>
+*Building infrastructure, one project at a time.*
 
 </div>
