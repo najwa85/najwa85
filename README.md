@@ -16,14 +16,14 @@
 
 ### About Me
 
-Electronics & Communications Engineering student with a background in Machine Learning and Deep Learning, currently focused on DevOps and infrastructure engineering.
+Electronics & Communications Engineering graduate from Mansoura University, with a technical background in Machine Learning and Deep Learning and a strong focus on DevOps and infrastructure engineering.
 
-Building hands-on projects involving Linux, Docker, Kubernetes, CI/CD, and monitoring, while applying software engineering practices to develop, containerize, and operate applications.
+Building hands-on projects involving Linux, Docker, Kubernetes, CI/CD, and monitoring, applying software engineering practices to develop, containerize, and operate applications.
 
 Interested in infrastructure automation, system reliability, cloud-native technologies, and bridging the gap between application development and operations.
 
 ```yaml
-current_focus:
+professional_focus:
   - Linux System Administration
   - Docker & Containerization
   - Kubernetes & Helm
@@ -31,7 +31,7 @@ current_focus:
   - Monitoring & Observability
   - Infrastructure Automation
 
-background:
+technical_background:
   - Python & Machine Learning
   - Deep Learning & Computer Vision
   - Data Processing & Model Evaluation
